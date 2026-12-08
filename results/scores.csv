@@ -1,0 +1,12 @@
+exam_revision,run,adapter,quantization,harness,score,max_score,percent,counted_in_headline,notes
+A,base-q3,none,Q3_K_M,no,17.2,48.6,35.4,no,base model only
+A,base-q4,none,Q4_K_M,no,22.2,48.6,45.7,no,base model only; quantization alone added about 10 points
+A,base-q3-guard,none,Q3_K_M,yes,26.9,48.6,55.3,no,harness changes only; no fine-tune
+A,v0.1,v0.1,Q3_K_M,yes,28.0,48.6,57.7,no,score rose but the model started refusing ordinary requests (see README)
+A,v0.2a,v0.2a,Q3_K_M,yes,30.4,48.6,62.7,no,over-refusal fixed; written answers weak
+A,v0.3,v0.3,Q3_K_M,yes,33.2,48.6,68.4,yes,start of headline (68%)
+B,v0.4-broken-merge,v0.4,IQ4_XS,yes,38.8,55.5,69.9,no,hand-written merge skipped expert-layer LoRA weights
+B,v0.4-splice-fallback,v0.4,IQ4_XS,yes,47.0,55.5,84.8,no,fallback build; could not load with speculative decoding enabled
+B,v0.4,v0.4,IQ4_XS,yes,46.8,55.5,84.4,yes,end of headline (84%); shipped build
+B,v0.4-stricter-guard,v0.4,IQ4_XS,yes,50.9,55.5,91.6,no,same model weights run with a stricter harness guard; out-of-scope category went from 0% to 100%
+B,v0.5,v0.5,IQ4_XS,yes,48.0,55.5,86.5,no,result file carries the v0.4 default model label; deployment notes say v0.5 was loaded

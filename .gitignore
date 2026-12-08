@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Training and export outputs (large, not for git)
+output/
+checkpoints/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+
+# Local exam runs
+results/runs/
+
+# Secrets and local config
+.env
+.env.*
+*.token
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

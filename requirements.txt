@@ -1,0 +1,11 @@
+# Exam runner
+requests
+
+# Training and merge (GPU machine only)
+unsloth
+trl
+transformers
+datasets
+peft
+accelerate
+bitsandbytes
